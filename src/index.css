@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-primary: #10b981; /* Emerald Green */
+  --color-secondary: #f97316; /* Bright Orange */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #166534 0%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Bento Grid Theme Foundations */
+.bento-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card:hover {
+  border-color: rgba(249, 115, 22, 0.2);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 8px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Specific Highlight Bento Cards */
+.bento-card-green {
+  background-color: #15803d; /* green-700 */
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(21, 128, 61, 0.2), 0 8px 10px -6px rgba(21, 128, 61, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card-green:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -5px rgba(21, 128, 61, 0.25), 0 10px 12px -6px rgba(21, 128, 61, 0.25);
+}
+
+.bento-card-orange {
+  background-color: #f97316; /* orange-500 */
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(249, 115, 22, 0.2), 0 8px 10px -6px rgba(249, 115, 22, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card-orange:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -5px rgba(249, 115, 22, 0.25), 0 10px 12px -6px rgba(249, 115, 22, 0.25);
+}
+
+.bento-card-dark {
+  background-color: #0f172a; /* slate-900 */
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.2), 0 8px 10px -6px rgba(15, 23, 42, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card-dark:hover {
+  transform: translateY(-2px);
+}
+
+/* Status Chips styling */
+.status-chip {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+}
+
+.status-available {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #bbf7d0;
+}
+
+.status-assigned {
+  background-color: #ffedd5;
+  color: #9a3412;
+  border-color: #fed7aa;
+}
+
+.status-distributed {
+  background-color: #e0f2fe;
+  color: #075985;
+  border-color: #bae6fd;
+}
+
+.status-rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+/* Custom layout backgrounds */
+.bg-light-green {
+  background-color: rgba(22, 163, 74, 0.05);
+}
+.bg-light-orange {
+  background-color: rgba(249, 115, 22, 0.05);
+}
+.border-slate-250 {
+  border-color: #e2e8f0;
+}
+.bg-slate-750 {
+  background-color: #1e293b;
+}
+.bg-emerald-55 {
+  background-color: rgba(22, 163, 74, 0.1);
+}

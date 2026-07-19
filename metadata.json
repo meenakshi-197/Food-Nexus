@@ -1,0 +1,6 @@
+{
+  "name": "FoodNexus",
+  "description": "A centralized food donation and redistribution management system designed as a full-stack DBMS capstone project with interactive SQL playground, ER diagrams, and PHP/MySQL source generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
